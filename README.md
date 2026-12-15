@@ -68,13 +68,13 @@ Start the Angular development server:
 
 ```bash
 ng serve
-```
+
 
 Open your browser and visit:
 
-```text
+
 http://localhost:4200/
-```
+
 
 ## 🔮 Future Enhancements
 
